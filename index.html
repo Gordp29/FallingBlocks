@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Falling Blocks</title>
+
+     <link rel="stylesheet" href="styles.css">
+     
+     <script src="pieces.js" defer></script>
+     <script src="scripts.js" defer></script>
+</head>
+<body>
+     <div class="wrapper">
+          
+          <div class="game-title">FALLING BLOCKS</div>
+
+          <div class="game-container">
+
+               <div id="pause-overlay"> PAUSED </div>
+
+               <div class="main-panel">
+                    <div class="play-area"> 
+                         <canvas id="boardCanvas" width="300px" height="600px"></canvas>
+
+                    </div>
+                    
+                    <div class="score-board-mobile">
+                         SCORE: <span class="score">0</span>
+                    </div>
+               </div>
+
+               <div class="right-panel">
+                    <div class="top-area">
+                         Holding
+                         <canvas id="holding-cell" width="100px" height="100px"></canvas>
+                    </div>
+                    <div class="middle-area">
+                         1st Preview
+                         <canvas id="piece-preview-one" width="100px" height="100px"></canvas>
+                         2nd Preview
+                         <canvas id="piece-preview-two" width="100px" height="100px"></canvas>
+                         3rd Preview
+                         <canvas id="piece-preview-three" width="100px" height="100px"></canvas>
+                    </div>
+                    <div class="bottom-area">
+                         <div class="score-board-desktop">
+                              SCORE: <span class="score">0</span>
+                         </div>
+                    </div>
+               </div>               
+          </div>     
+          
+          <div id="game-over-overlay"> 
+               <div class="over-message">GAME OVER</div>
+               <div class="score-board-game-over">
+                    <div class="score-display">
+                         SCORE: <span class="score">0</span>
+                    </div>
+                    
+                    <div class="highscore-board">
+                         <div class="highscore-label">Pevious High Scores</div>
+
+                         <ul id="highscore-list">
+                              <!-- Container for high scores -->
+                         </ul>
+                    </div>      
+               </div>
+          </div>
+     </div>
+</body>
+</html>
+
+
